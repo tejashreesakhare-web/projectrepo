@@ -1,2 +1,4 @@
 Welcome to Git conflict demonstration.
 This is the original content.
+
+This change is from the main branch.
