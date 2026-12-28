@@ -1,2 +1,5 @@
 Welcome to Git conflict demonstration.
 This is the original content.
+
+Welcome to Git conflict demonstration.
+This change is from the feature branch.
