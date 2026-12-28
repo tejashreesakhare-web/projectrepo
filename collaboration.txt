@@ -1,0 +1,2 @@
+This file demonstrates collaboration using Git and GitHub.
+Changes are contributed through the collaborator-update branch.
